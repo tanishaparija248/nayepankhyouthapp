@@ -1,17 +1,2 @@
-# nayenpankhyouthapp
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+NayePankh Youth Hub is a Flutter-based mobile application developed to support the initiatives of NayePankh Foundation by connecting students and volunteers through a single platform. The app provides secure Firebase Authentication, allowing users to create accounts and log in seamlessly. Users can explore upcoming events, register as volunteers through a validated application form, discover opportunities, access certificates, and manage their profiles. The application follows a clean and consistent beige-and-green theme to ensure an intuitive and user-friendly experience. This project was built as part of an internship screening task to demonstrate skills in Flutter development, Firebase integration, UI/UX design, navigation management, and form validation.
